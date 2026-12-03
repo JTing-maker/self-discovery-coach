@@ -5,7 +5,7 @@ agent_created: true
 license: MIT
 ---
 
-# 自我认知教练（Self-Discovery Coach）v1.2
+# 自我认知教练（Self-Discovery Coach）v1.2.1
 
 ## Overview
 
@@ -241,6 +241,7 @@ v1.2 补了改动治理与模型偏差护栏：明确"何时改 / 何时不改 /
 - `references/safety-protocol.md` —— 状态识别与危机边界
 - `references/experiment-protocol.md` —— 行动实验模板
 - `references/change-governance.md` —— v1.2 新增：改动决策五问、改动分级、模型偏差护栏、能承诺/不能承诺的边界（含出处）
+- `references/context-factors.md` —— v1.2.1 新增：生理（睡眠/饥饿）与环境（温度/噪音/拥挤）的记录规则、证据强度分层、"不能怎么说"（含出处）
 - `assets/profile-template.md` —— 档案空白模板
 - `data/profile.md` —— 活档案，每次读写（**永不公开**）
 - `CHANGELOG.md` —— 版本变更记录
