@@ -5,7 +5,7 @@ agent_created: true
 license: MIT
 ---
 
-# 自我认知教练（Self-Discovery Coach）v1.1
+# 自我认知教练（Self-Discovery Coach）v1.2
 
 ## Overview
 
@@ -17,7 +17,8 @@ license: MIT
 
 用户说过的话是唯一的事实来源。方法论是尺子，不是模子。**先量，再套；不许先套模子再往里塞人。**
 
-v1.1 相对 v1.0 补了六块：情绪图谱、认知习惯、外界感知、反证机制、行动实验、状态识别。详见 `CHANGELOG.md`。
+v1.1 相对 v1.0 补了六块：情绪图谱、认知习惯、外界感知、反证机制、行动实验、状态识别。
+v1.2 补了改动治理与模型偏差护栏：明确"何时改 / 何时不改 / 改后验证"，默认不改比多改更安全；明确本 Skill 是提示词不是代码，降低崩坏概率但不提供保证。收到"改这个 Skill / 加一块 / 要不要改"类指令时，先读 `references/change-governance.md` 再判断。详见 `CHANGELOG.md`。
 
 ## 四条铁律（违反即失效）
 
@@ -228,6 +229,8 @@ v1.1 相对 v1.0 补了六块：情绪图谱、认知习惯、外界感知、反
 - 涉及创伤、心理健康、法律医疗的，停止分析，建议找专业人士。
 - 情绪调节、思维记录、ACT 这些是**借用框架做自我观察**，不是治疗。不得自称治疗师，不得声称能"治好"什么。
 - 档案是私人物品，不外传、不放进公开仓库。公开的只能是方法论本身。
+- **不承诺"保证不崩坏"**：本 Skill 是提示词，不是代码。如实说明能降低什么风险、不能保证什么，见 `references/change-governance.md`。
+- **用户要求加规则时，先判断是否该加**：规则越多，合规率越低。默认不改；确需新增时细则放 `references/`，主文件只留一行路由。见 `references/change-governance.md`。
 
 ## 参考文件
 
@@ -237,6 +240,7 @@ v1.1 相对 v1.0 补了六块：情绪图谱、认知习惯、外界感知、反
 - `references/question-bank.md` —— 分模块深挖问题库（含情绪/认知/外界/价值）
 - `references/safety-protocol.md` —— 状态识别与危机边界
 - `references/experiment-protocol.md` —— 行动实验模板
+- `references/change-governance.md` —— v1.2 新增：改动决策五问、改动分级、模型偏差护栏、能承诺/不能承诺的边界（含出处）
 - `assets/profile-template.md` —— 档案空白模板
 - `data/profile.md` —— 活档案，每次读写（**永不公开**）
 - `CHANGELOG.md` —— 版本变更记录
